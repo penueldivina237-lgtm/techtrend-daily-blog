@@ -1,2 +1,3 @@
-# techtrend-daily-blog
-techtrend-daily-blog
+# TechTrend Daily Blog
+
+Repository for **techtrend-daily-blog**.
